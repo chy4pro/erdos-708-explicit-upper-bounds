@@ -382,8 +382,9 @@ system's own exhaustive audits cover $190\,246\,980$ window instances on five to
 blind by a Claude Opus 5 agent, which recomputed every constant in exact arithmetic, verified the four-prime
 certificate exhaustively over all weight vectors in $\{0,\tfrac16,\dots,1\}^4$ on the primes $2,3,5,7$ for all
 $m\le210$ and all windows ($105\,884\,100$ instances), established the optimality of the primorial cutoff and the
-sharper bound $m\ge66$, and confirmed that the region of Proposition~\ref{prop:remains} is non-empty. None of the
-results of this section is formalised.
+sharper bound $m\ge66$, and confirmed that the region of Proposition~\ref{prop:remains} is non-empty.
+Theorem~\ref{thm:incidence} and Corollary~\ref{cor:betan} are formalised in
+\texttt{Erdos708/CollisionCycle.lean}.
 The bound of Theorem~\ref{thm:incidence} was found by GPT-6 (web interface, ``Pro'') in a $46$-minute
 run on 2026-09-08 aimed at the conjecture itself, which it did not reach; the run also restated three
 results of the introduction and of Section~\ref{sec:ksplit} as if new, and those are not repeated here.
